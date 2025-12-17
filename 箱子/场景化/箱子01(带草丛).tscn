@@ -1,0 +1,104 @@
+[gd_scene load_steps=15 format=3 uid="uid://duki30lsnh8j4"]
+
+[ext_resource type="Texture2D" uid="uid://by0tfv5kcny7i" path="res://图片序列帧/Shadow.png" id="1_51jt3"]
+[ext_resource type="Texture2D" uid="uid://dhiqeueu12xrw" path="res://图片序列帧/箱子01销毁动画(带草丛).png" id="2_51jt3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sp435"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(0, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bo58b"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(96, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23hda"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(192, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3jr1m"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(288, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xtp7"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(384, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kysvo"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(480, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_soxlq"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(576, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m8u0u"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(672, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iuwt2"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(768, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xs57c"]
+atlas = ExtResource("2_51jt3")
+region = Rect2(864, 0, 96, 93)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_soxlq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sp435")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bo58b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23hda")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3jr1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6xtp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kysvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_soxlq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m8u0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iuwt2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xs57c")
+}],
+"loop": false,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_52v10"]
+size = Vector2(28, 15)
+
+[node name="箱子01(带草丛)" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 0.5882353)
+position = Vector2(5.9604645e-08, 1)
+scale = Vector2(1.31, 1.31)
+texture = ExtResource("1_51jt3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -11)
+sprite_frames = SubResource("SpriteFrames_soxlq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_52v10")

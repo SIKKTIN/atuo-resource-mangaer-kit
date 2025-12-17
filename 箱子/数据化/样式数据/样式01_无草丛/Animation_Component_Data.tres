@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="I_Tool_Basic_Data" load_steps=2 format=3 uid="uid://3o8m5o0dg1h4"]
+
+[ext_resource type="Script" uid="uid://n2r73fadrvc8" path="res://自动化_工具链/基类工具脚本/I_Tool_Basic_Data.gd" id="1_dnpcr"]
+
+[resource]
+script = ExtResource("1_dnpcr")
+unique_name = "Animation_Component"
+scale = Vector2(1, 1)
+extra_data_map = {
+"default_animation_name": "样式01_无草丛",
+"extra_animation_name_map": Dictionary[String, bool]({})
+}

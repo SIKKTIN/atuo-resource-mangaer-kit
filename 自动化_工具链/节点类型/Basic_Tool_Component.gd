@@ -1,0 +1,2 @@
+@tool
+class_name Basic_Tool_Component extends I_Tool_Component

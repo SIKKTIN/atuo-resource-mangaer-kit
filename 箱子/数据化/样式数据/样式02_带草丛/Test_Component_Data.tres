@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="I_Tool_Basic_Data" load_steps=2 format=3 uid="uid://ndcwyolj4xga"]
+
+[ext_resource type="Script" uid="uid://n2r73fadrvc8" path="res://自动化_工具链/基类工具脚本/I_Tool_Basic_Data.gd" id="1_qd1ny"]
+
+[resource]
+script = ExtResource("1_qd1ny")
+unique_name = "Test_Component"
+scale = Vector2(1, 1)

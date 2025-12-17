@@ -1,0 +1,366 @@
+[gd_scene load_steps=55 format=3 uid="uid://dkk4nfxdoe2su"]
+
+[ext_resource type="Script" uid="uid://cf436aol2tyeu" path="res://箱子/数据化/箱子.gd" id="1_aavaj"]
+[ext_resource type="Texture2D" uid="uid://by0tfv5kcny7i" path="res://图片序列帧/Shadow.png" id="2_bffq0"]
+[ext_resource type="Texture2D" uid="uid://dhiqeueu12xrw" path="res://图片序列帧/箱子01销毁动画(带草丛).png" id="3_h242h"]
+[ext_resource type="Script" uid="uid://bsm62nib2ustg" path="res://自动化_工具链/节点类型/Basic_Tool_Component.gd" id="4_s3dng"]
+[ext_resource type="Texture2D" uid="uid://b1drvhbgjd2jx" path="res://图片序列帧/箱子01销毁动画.png" id="4_yinhj"]
+[ext_resource type="Texture2D" uid="uid://ddt26a23v6e7i" path="res://图片序列帧/箱子02销毁动画.png" id="5_o0we7"]
+[ext_resource type="Texture2D" uid="uid://bgi7ky5pjq1j3" path="res://图片序列帧/箱子02销毁动画(无草丛).png" id="6_1l845"]
+[ext_resource type="Script" uid="uid://tauvvc7gnjci" path="res://自动化_工具链/节点类型/AnimateSprite_Tool_Component.gd" id="6_dinnw"]
+[ext_resource type="Script" uid="uid://ujjft7witis8" path="res://自动化_工具链/工具/I_Tool_Saver.gd" id="7_1l845"]
+[ext_resource type="Script" uid="uid://nas4d3ey17kk" path="res://自动化_工具链/工具/I_Tool_Changer.gd" id="8_qnlnh"]
+[ext_resource type="Resource" uid="uid://cs64xboumqeg7" path="res://箱子/数据化/样式数据/样式02_带草丛/样式02_带草丛.tres" id="11_byhsc"]
+[ext_resource type="Script" uid="uid://n2r73fadrvc8" path="res://自动化_工具链/基类工具脚本/I_Tool_Basic_Data.gd" id="12_ysbsf"]
+[ext_resource type="Resource" uid="uid://c8wa6x6ojp8dr" path="res://箱子/数据化/样式数据/样式02_带草丛/Animation_Component_Data.tres" id="13_ysbsf"]
+[ext_resource type="Resource" uid="uid://blhhvgui0ujf5" path="res://箱子/数据化/样式数据/样式02_带草丛/Shadow_Component_Data.tres" id="14_lrajg"]
+[ext_resource type="Resource" uid="uid://dxgcwc5pqi47h" path="res://箱子/数据化/样式数据/样式02_带草丛/StaticBody_Component_Data.tres" id="15_50ltq"]
+[ext_resource type="Resource" uid="uid://ndcwyolj4xga" path="res://箱子/数据化/样式数据/样式02_带草丛/Test_Component_Data.tres" id="16_ysbsf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_byhsc"]
+size = Vector2(30, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_82q4w"]
+atlas = ExtResource("3_h242h")
+region = Rect2(0, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkvw6"]
+atlas = ExtResource("3_h242h")
+region = Rect2(96, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yinhj"]
+atlas = ExtResource("3_h242h")
+region = Rect2(192, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0we7"]
+atlas = ExtResource("3_h242h")
+region = Rect2(288, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1l845"]
+atlas = ExtResource("3_h242h")
+region = Rect2(384, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnlnh"]
+atlas = ExtResource("3_h242h")
+region = Rect2(480, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s3dng"]
+atlas = ExtResource("3_h242h")
+region = Rect2(576, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dinnw"]
+atlas = ExtResource("3_h242h")
+region = Rect2(672, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m7ss1"]
+atlas = ExtResource("3_h242h")
+region = Rect2(768, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3720c"]
+atlas = ExtResource("3_h242h")
+region = Rect2(864, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6dsk8"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(0, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_byhsc"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(96, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ysbsf"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(192, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lrajg"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(288, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_50ltq"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(384, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3bge"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(480, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y80cf"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(576, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g7ejl"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(672, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6big8"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(768, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sagdw"]
+atlas = ExtResource("4_yinhj")
+region = Rect2(864, 0, 96, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmrqk"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ysp8n"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r3aym"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvlm7"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v6wqy"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sy185"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5px1"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21dyy"]
+atlas = ExtResource("5_o0we7")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wgd8y"]
+atlas = ExtResource("6_1l845")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gduye"]
+atlas = ExtResource("6_1l845")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iigt7"]
+atlas = ExtResource("6_1l845")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2yfy"]
+atlas = ExtResource("6_1l845")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0yi6"]
+atlas = ExtResource("6_1l845")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8q4aj"]
+atlas = ExtResource("6_1l845")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ptia0"]
+atlas = ExtResource("6_1l845")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_di17e"]
+atlas = ExtResource("6_1l845")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6dsk8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_82q4w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wkvw6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yinhj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o0we7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1l845")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnlnh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s3dng")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dinnw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m7ss1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3720c")
+}],
+"loop": false,
+"name": &"样式01_带草丛",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6dsk8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_byhsc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ysbsf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lrajg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_50ltq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3bge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y80cf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g7ejl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6big8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sagdw")
+}],
+"loop": false,
+"name": &"样式01_无草丛",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmrqk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ysp8n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r3aym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvlm7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v6wqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sy185")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5px1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21dyy")
+}],
+"loop": false,
+"name": &"样式02_带草丛",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wgd8y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gduye")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iigt7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w2yfy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0yi6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8q4aj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ptia0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_di17e")
+}],
+"loop": false,
+"name": &"样式02_无草丛",
+"speed": 15.0
+}]
+
+[node name="箱子" type="Node2D" node_paths=PackedStringArray("register_comp_map")]
+script = ExtResource("1_aavaj")
+out_style = 1
+data_path_map = Dictionary[String, String]({
+"样式01_带草丛": "res://箱子/数据化/样式数据/样式01_带草丛/样式01_带草丛.tres",
+"样式01_无草丛": "res://箱子/数据化/样式数据/样式01_无草丛/样式01_无草丛.tres",
+"样式02_带草丛": "res://箱子/数据化/样式数据/样式02_带草丛/样式02_带草丛.tres",
+"样式02_无草丛": "res://箱子/数据化/样式数据/样式02_无草丛/样式02_无草丛.tres"
+})
+register_comp_map = {
+"Animation_Component": NodePath("Animation_Comp"),
+"Shadow_Component": NodePath("Sprite2D"),
+"StaticBody_Component": NodePath("StaticBody2D"),
+"Test_Component": NodePath("Test_Comp")
+}
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+script = ExtResource("4_s3dng")
+unique_name = "StaticBody_Component"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_byhsc")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 0.5882353)
+position = Vector2(5.9604645e-08, -0.9999999)
+scale = Vector2(1.71, 1.71)
+texture = ExtResource("2_bffq0")
+script = ExtResource("4_s3dng")
+unique_name = "Shadow_Component"
+
+[node name="Animation_Comp" type="Node2D" parent="." node_paths=PackedStringArray("animate_sprite")]
+scale = Vector2(1.315, 1.315)
+script = ExtResource("6_dinnw")
+animate_sprite = NodePath("AnimatedSprite2D")
+default_animation_name = "样式02_带草丛"
+unique_name = "Animation_Component"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Animation_Comp"]
+position = Vector2(0, -14)
+sprite_frames = SubResource("SpriteFrames_6dsk8")
+animation = &"样式02_带草丛"
+
+[node name="Test_Comp" type="Node2D" parent="."]
+script = ExtResource("4_s3dng")
+unique_name = "Test_Component"
+
+[node name="I_Tool_Saver" type="Node2D" parent="."]
+script = ExtResource("7_1l845")
+"保存根文件夹路径" = "res://箱子/数据化/样式数据/"
+metadata/_custom_type_script = "uid://ujjft7witis8"
+
+[node name="I_Tool_Changer" type="Node2D" parent="." node_paths=PackedStringArray("register_comp_map")]
+script = ExtResource("8_qnlnh")
+data = ExtResource("11_byhsc")
+register_comp_map = {
+"Animation_Component": NodePath("../Animation_Comp"),
+"Shadow_Component": NodePath("../Sprite2D"),
+"StaticBody_Component": NodePath("../StaticBody2D"),
+"Test_Component": NodePath("../Test_Comp")
+}
+bind_data_map = Dictionary[String, ExtResource("12_ysbsf")]({
+"Animation_Component": ExtResource("13_ysbsf"),
+"Shadow_Component": ExtResource("14_lrajg"),
+"StaticBody_Component": ExtResource("15_50ltq"),
+"Test_Component": ExtResource("16_ysbsf")
+})
+metadata/_custom_type_script = "uid://nas4d3ey17kk"

@@ -1,0 +1,90 @@
+[gd_scene load_steps=13 format=3 uid="uid://cccre2rq6u2ay"]
+
+[ext_resource type="Texture2D" uid="uid://by0tfv5kcny7i" path="res://图片序列帧/Shadow.png" id="1_dd0jp"]
+[ext_resource type="Texture2D" uid="uid://bgi7ky5pjq1j3" path="res://图片序列帧/箱子02销毁动画(无草丛).png" id="2_dd0jp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_brlty"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekedd"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gwbka"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2rvp4"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpr2g"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6v87x"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77w5o"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b84tm"]
+atlas = ExtResource("2_dd0jp")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_soxlq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_brlty")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ekedd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gwbka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2rvp4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpr2g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6v87x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77w5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b84tm")
+}],
+"loop": false,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_52v10"]
+size = Vector2(28, 15)
+
+[node name="箱子01(带草丛)" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 0.5882353)
+position = Vector2(5.9604645e-08, 1)
+scale = Vector2(1.31, 1.31)
+texture = ExtResource("1_dd0jp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -11)
+sprite_frames = SubResource("SpriteFrames_soxlq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_52v10")
